@@ -9,4 +9,4 @@ Efter att jag har kollat igenom Magnus kod och förstått det mesta så skulle j
 ## Negativa erfarenheter
 Det gick inte för mig att rita ut scoreboarden, och att göra paddles större medan spelet kördes fungerade inte. Jag kanske inte förstod koden helt eller så googlade jag inte tillräckligt.
 ## Sammanfattning
-Jag har blivit bättre på att tolka kod. Jag kanske borde googla mer eller vara ännu snabbare på att fråga efter hjälp när jag inte förstår något. Min produkt skulle jag säga är ganska likt pong vilket var målet. Scoreboarden skulle kunna vara bättre och man kan lägga till så att spelaren själv får välja storlekar och hastighet på bollen och paddles.
+Jag har blivit bättre på att tolka kod. Jag kanske borde googla mer eller vara ännu snabbare på att fråga efter hjälp när jag inte förstår något. Jag borde även kommentera min kod mer. Min produkt skulle jag säga är ganska likt pong vilket var målet. Scoreboarden skulle kunna vara bättre och man kan lägga till så att spelaren själv får välja storlekar och hastighet på bollen och paddles.
